@@ -150,7 +150,7 @@ class BaseTest(_test.TestCase):
 
         responses.add(
             responses.POST,
-            "https://api.openrouteservice.org/directions",
+            "https://api.heigit.org/openrouteservice/directions",
             json=None,
             status=200,
             content_type="application/json",
