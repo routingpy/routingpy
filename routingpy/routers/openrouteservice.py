@@ -27,7 +27,7 @@ from ..matrix import Matrix
 class ORS:
     """Performs requests to the ORS API services."""
 
-    _DEFAULT_BASE_URL = "https://api.openrouteservice.org"
+    _DEFAULT_BASE_URL = "https://api.heigit.org/openrouteservice"
 
     def __init__(
         self,
@@ -44,7 +44,7 @@ class ORS:
         """
         Initializes an openrouteservice client.
 
-        :param api_key: ORS API key. Required if https://api.openrouteservice.org is used.
+        :param api_key: ORS API key. Required if https://api.heigit.org/openrouteservice is used.
         :type api_key: str
 
         :param base_url: The base URL for the request. Defaults to the ORS API
